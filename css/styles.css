@@ -3169,6 +3169,22 @@ input:focus {
   background-color: #ECFDF5 !important;
 }
 
+/* Tarjeta Vendida en #proyectos (Y-41) */
+.y41-card--vendida .y41-cover-img {
+  filter: grayscale(45%) brightness(0.85);
+}
+
+.y41-badge-preventa--vendida {
+  background-color: #991b1b;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.y41-badge-preventa--vendida::before {
+  background-color: #ffffff;
+  animation: none;
+}
+
 /* Espacio entre las dos tarjetas */
 .preventa-card-2 {
   margin-top: 2rem;
