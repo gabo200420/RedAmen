@@ -155,6 +155,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const title = card.dataset.title || card.getAttribute('data-title') || '';
     const id = card.dataset.id || card.getAttribute('data-id') || '';
     if (isCardSold(card)) {
+      const customSoldMsg = card.dataset.waSoldMessage || card.getAttribute('data-wa-sold-message') || '';
+      if (customSoldMsg) return customSoldMsg;
       return `Hola RedAmen Inmuebles, vi que ya vendieron la ${title} (${id.toUpperCase()}). ¿Tienen alguna propiedad similar disponible?`;
     }
     return `Hola RedAmen Inmuebles, deseo información y agendar visita para ${title} (Código: ${id}).`;
